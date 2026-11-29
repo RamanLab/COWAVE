@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "COWAVE"
+type: software
+abstract: "Daily COVID-19 case data for every country, labelled day by day as wave or non-wave, with engineered features and baseline classifiers for predicting waves."
+authors:
+  - given-names: "Melpakkam"
+    family-names: "Pradeep"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/COWAVE"
+url: "https://ramanlab.github.io/software/cowave/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "COWAVE: A Labelled COVID-19 Wave Dataset for Building Predictive Models"
+  authors:
+    - given-names: "Melpakkam"
+      family-names: "Pradeep"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "PLoS ONE"
+  year: 2023
+  volume: "18"
+  start: "e0284076"
+  doi: "10.1371/journal.pone.0284076"
+
